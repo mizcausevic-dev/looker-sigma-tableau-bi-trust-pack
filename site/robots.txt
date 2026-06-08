@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mizcausevic-dev.github.io/looker-sigma-tableau-bi-trust-pack/sitemap.xml
